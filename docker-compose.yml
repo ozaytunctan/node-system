@@ -1,0 +1,16 @@
+services:
+  nodedb:
+    image: postgres
+    environment:
+      POSTGRES_USER: otunctan
+      POSTGRES_PASSWORD: otunctan123456
+      POSTGRES_DB: nodedb
+    ports:
+      - "6000:5432"
+    networks:
+      db_net:
+
+
+networks:
+  db_net:
+    driver: bridge
